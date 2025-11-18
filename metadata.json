@@ -1,0 +1,5 @@
+{
+  "name": "Wownero Bridge",
+  "description": "An AI-powered conversion pathfinder and estimator for bridging ERC20 tokens to the privacy coin Wownero.",
+  "requestFramePermissions": []
+}
